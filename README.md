@@ -91,30 +91,9 @@ Para encerrar o servidor, pressione `Ctrl + C`.
 
 ## Endpoints
 
-  ---------------------------------------------------------------------------
-  Método            Rota                  Descrição         Status esperado
-  ----------------- --------------------- ----------------- -----------------
-  POST              `/personagens`        Cadastra um       201
-                                          personagem        
-
-  GET               `/personagens`        Lista todos os    200
-                                          personagens, com  
-                                          filtro opcional   
-                                          por casa          
-
-  GET               `/personagens/{id}`   Busca um          200 ou 404
-                                          personagem pelo   
-                                          ID                
-
-  PUT               `/personagens/{id}`   Atualiza um       200 ou 404
-                                          personagem        
-
-  DELETE            `/personagens/{id}`   Remove um         204 ou 404
-                                          personagem        
-  ---------------------------------------------------------------------------
-
-Requisições com dados inválidos também podem retornar 422. Falhas
-internas podem retornar 500.
+<p align="center">
+    <img src="assets/imagem.png" width="800" alt="API Westeros">
+</p>
 
 ### POST /personagens
 
